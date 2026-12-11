@@ -1,0 +1,147 @@
+{
+  "game_id": "y2k_pop_001",
+  "title": "The Ultimate Y2K Pop Culture Quiz",
+  "language": "en",
+  "questions": [
+    {
+      "id": "Q001",
+      "category": "Music",
+      "difficulty": "easy",
+      "question": "Which Britney Spears hit opens with the line “I think I did it again”?",
+      "options": [
+        { "id": "A", "text": "Lucky" },
+        { "id": "B", "text": "Oops!... I Did It Again" },
+        { "id": "C", "text": "Stronger" },
+        { "id": "D", "text": "Toxic" }
+      ],
+      "correct_answer": "B",
+      "explanation": "“Oops!... I Did It Again” was the title track and lead single from Britney Spears’ 2000 album."
+    },
+    {
+      "id": "Q002",
+      "category": "Movies & TV",
+      "difficulty": "easy",
+      "question": "What year did the teen comedy Mean Girls first hit theaters?",
+      "options": [
+        { "id": "A", "text": "2002" },
+        { "id": "B", "text": "2003" },
+        { "id": "C", "text": "2004" },
+        { "id": "D", "text": "2005" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Mean Girls premiered in the United States on April 30, 2004, and quickly became a quotable teen classic."
+    },
+    {
+      "id": "Q003",
+      "category": "Music",
+      "difficulty": "medium",
+      "question": "Who joined Beyoncé on her 2003 breakout solo single “Crazy in Love”?",
+      "options": [
+        { "id": "A", "text": "Usher" },
+        { "id": "B", "text": "Pharrell Williams" },
+        { "id": "C", "text": "Jay-Z" },
+        { "id": "D", "text": "Nelly" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Jay-Z features on “Crazy in Love,” Beyoncé’s debut solo single from her album Dangerously in Love."
+    },
+    {
+      "id": "Q004",
+      "category": "Movies & TV",
+      "difficulty": "medium",
+      "question": "What was the name of Miley Stewart’s pop-star alter ego on Disney Channel’s Hannah Montana?",
+      "options": [
+        { "id": "A", "text": "Lola LaRue" },
+        { "id": "B", "text": "Hannah Montana" },
+        { "id": "C", "text": "Maddie Star" },
+        { "id": "D", "text": "Lily Rose" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Miley Stewart, played by Miley Cyrus, secretly lived a double life as pop star Hannah Montana."
+    },
+    {
+      "id": "Q005",
+      "category": "Internet Culture",
+      "difficulty": "medium",
+      "question": "Getting “Rickrolled” meant being tricked into hearing which song?",
+      "options": [
+        { "id": "A", "text": "“Take On Me” by a-ha" },
+        { "id": "B", "text": "“Never Gonna Give You Up” by Rick Astley" },
+        { "id": "C", "text": "“All Star” by Smash Mouth" },
+        { "id": "D", "text": "“Blue (Da Ba Dee)” by Eiffel 65" }
+      ],
+      "correct_answer": "B",
+      "explanation": "The bait-and-switch meme sends people to Rick Astley’s 1987 video for “Never Gonna Give You Up.”"
+    },
+    {
+      "id": "Q006",
+      "category": "Internet Culture",
+      "difficulty": "medium",
+      "question": "Who appeared as the default first friend on many early MySpace profiles?",
+      "options": [
+        { "id": "A", "text": "Tom Anderson" },
+        { "id": "B", "text": "Mark Zuckerberg" },
+        { "id": "C", "text": "Chris DeWolfe" },
+        { "id": "D", "text": "Justin Timberlake" }
+      ],
+      "correct_answer": "A",
+      "explanation": "MySpace co-founder Tom Anderson was automatically added as the first friend on users’ profiles."
+    },
+    {
+      "id": "Q007",
+      "category": "Fashion & Celebrities",
+      "difficulty": "medium",
+      "question": "Which British designer created Carrie Bradshaw’s dramatic wedding dress in the 2008 Sex and the City movie?",
+      "options": [
+        { "id": "A", "text": "Alexander McQueen" },
+        { "id": "B", "text": "Stella McCartney" },
+        { "id": "C", "text": "Vivienne Westwood" },
+        { "id": "D", "text": "John Galliano" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Carrie’s ivory silk duchess satin wedding gown was designed by Vivienne Westwood."
+    },
+    {
+      "id": "Q008",
+      "category": "Fashion & Celebrities",
+      "difficulty": "medium",
+      "question": "Who co-founded the fashion label Baby Phat, known for its cat-logo streetwear?",
+      "options": [
+        { "id": "A", "text": "Kimora Lee Simmons" },
+        { "id": "B", "text": "Gwen Stefani" },
+        { "id": "C", "text": "Nicole Richie" },
+        { "id": "D", "text": "Jennifer Lopez" }
+      ],
+      "correct_answer": "A",
+      "explanation": "Model and entrepreneur Kimora Lee Simmons launched Baby Phat in 1999 as a women’s line connected to Phat Farm."
+    },
+    {
+      "id": "Q009",
+      "category": "Gaming & Entertainment",
+      "difficulty": "hard",
+      "question": "Which Harmonix-developed rhythm game, published by RedOctane, started the Guitar Hero series in 2005?",
+      "options": [
+        { "id": "A", "text": "Guitar Hero II" },
+        { "id": "B", "text": "Guitar Hero Encore: Rocks the 80s" },
+        { "id": "C", "text": "Guitar Hero" },
+        { "id": "D", "text": "Guitar Hero III: Legends of Rock" }
+      ],
+      "correct_answer": "C",
+      "explanation": "The original Guitar Hero launched in 2005 for PlayStation 2, developed by Harmonix and published by RedOctane."
+    },
+    {
+      "id": "Q010",
+      "category": "Gaming & Entertainment",
+      "difficulty": "hard",
+      "question": "Which Sony handheld console first launched in Japan in December 2004?",
+      "options": [
+        { "id": "A", "text": "PlayStation Vita" },
+        { "id": "B", "text": "PlayStation Portable (PSP)" },
+        { "id": "C", "text": "PocketStation" },
+        { "id": "D", "text": "WonderSwan Color" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sony released the PlayStation Portable in Japan on December 12, 2004, before its North American and European launches."
+    }
+  ]
+}

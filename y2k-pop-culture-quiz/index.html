@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5eafa">
+    <meta name="description" content="How well do you really know the 2000s? Take the ultimate Y2K pop culture quiz.">
+    <title>The Ultimate Y2K Pop Culture Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/game.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <p class="issue-label">THE CULTURE FILES <span>№ 001</span></p>
+        <span class="header-sparkle" aria-hidden="true">✦</span>
+      </header>
+
+      <main id="main-content">
+        <section class="screen intro-screen is-active" id="intro-screen" aria-labelledby="game-title">
+          <div class="intro-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> A trip down the dial-up rabbit hole</p>
+            <h1 id="game-title">The Ultimate<br><span class="title-accent">Y2K Pop Culture</span><br>Quiz<span class="title-period">.</span></h1>
+            <p class="tagline">How well do you <em>really</em> know the 2000s?</p>
+            <div class="game-facts" aria-label="Game details">
+              <span><span class="fact-icon">✳</span> 10 QUESTIONS</span>
+              <span><span class="fact-icon">◷</span> 2–3 MINUTES</span>
+            </div>
+            <button class="button button-primary play-button" id="play-button" type="button">
+              <span>Play now</span><span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="micro-copy">No downloads. Just core memories.</p>
+          </div>
+
+          <div class="cover-art" aria-label="Y2K-inspired magazine cover artwork">
+            <div class="cover-topline"><span>POP CULTURE</span><span>EST. 2000</span></div>
+            <div class="cover-orbit orbit-one"></div>
+            <div class="cover-orbit orbit-two"></div>
+            <div class="cover-star star-one" aria-hidden="true">✳</div>
+            <div class="cover-star star-two" aria-hidden="true">✦</div>
+            <div class="cover-star star-three" aria-hidden="true">✧</div>
+            <div class="cover-disc" aria-hidden="true"><span>Y2K</span></div>
+            <div class="cover-sticker">100%<br>ICONIC</div>
+            <div class="cover-title" aria-hidden="true">THE<br><span>2000s</span><br>CALLED.</div>
+            <div class="cover-bottomline"><span>YOUR MOMENT IS NOW</span><span>VOL. 01</span></div>
+            <div class="cover-sheen" aria-hidden="true"></div>
+          </div>
+          <p class="intro-caption">A little nostalgia. A lot of main-character energy.</p>
+        </section>
+
+        <section class="screen quiz-screen" id="quiz-screen" aria-labelledby="question-text" hidden>
+          <div class="quiz-topline">
+            <button class="text-button" id="exit-button" type="button" aria-label="Exit quiz and return to introduction">← <span>Back to cover</span></button>
+            <span class="quiz-edition">THE Y2K EDITION</span>
+            <div class="timer" id="timer" aria-label="20 seconds remaining">
+              <span class="timer-icon" aria-hidden="true">◷</span>
+              <span id="timer-value">20</span><span class="timer-unit">SEC</span>
+            </div>
+          </div>
+          <div class="progress-meta">
+            <span class="question-count" id="question-count">01 <span>/ 10</span></span>
+            <span class="category-pill" id="category-pill">MUSIC</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="question-panel">
+            <div class="question-kicker"><span class="kicker-star" aria-hidden="true">✳</span><span id="difficulty-label">A LITTLE NOSTALGIA...</span></div>
+            <h2 id="question-text" tabindex="-1"></h2>
+            <div class="answers" id="answers" role="group" aria-label="Answer choices"></div>
+            <div class="feedback" id="feedback" aria-live="polite" hidden>
+              <div class="feedback-heading"><span class="feedback-icon" aria-hidden="true"></span><strong id="feedback-title"></strong></div>
+              <p id="explanation"></p>
+            </div>
+            <div class="quiz-actions">
+              <p class="keyboard-hint" id="keyboard-hint">Choose your answer to unlock the next question <span aria-hidden="true">↗</span></p>
+              <button class="button button-primary next-button" id="next-button" type="button" disabled>
+                <span>Lock it in</span><span class="button-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </div>
+          <div class="quiz-footer"><span>TRUST YOUR 2000s INSTINCTS</span><span>✦ &nbsp; NO CHEATING, ICON</span></div>
+        </section>
+
+        <section class="screen result-screen" id="result-screen" aria-labelledby="result-title" hidden>
+          <div class="result-confetti" aria-hidden="true"><span>✳</span><span>✦</span><span>✧</span><span>✳</span></div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Your totally official Y2K report</p>
+          <p class="result-pretitle">THE VERDICT IS IN</p>
+          <div class="score-lockup"><strong id="final-score">0</strong><span>/ 10</span></div>
+          <p class="score-percent" id="score-percent">0% CULTURE LOADED</p>
+          <h1 id="result-title">Pop culture casual</h1>
+          <p class="result-message" id="result-message"></p>
+          <div class="result-stamp" aria-hidden="true"><span>Y2K</span><small>APPROVED</small></div>
+          <div class="result-actions">
+            <button class="button button-primary" id="replay-button" type="button"><span>Play again</span><span class="button-arrow" aria-hidden="true">↻</span></button>
+            <button class="button button-secondary" id="share-button" type="button"><span>Share your score</span><span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+          <a class="result-back-link" href="#" id="result-back-link">← Back to the cover</a>
+        </section>
+
+        <section class="screen error-screen" id="error-screen" aria-labelledby="error-title" hidden>
+          <div class="error-card">
+            <span class="error-sparkle" aria-hidden="true">✳</span>
+            <p class="eyebrow">A tiny technical hiccup</p>
+            <h1 id="error-title">The quiz is buffering.</h1>
+            <p id="error-message">We couldn't load the quiz right now. Check your connection and try again.</p>
+            <button class="button button-primary" id="retry-button" type="button"><span>Try again</span><span class="button-arrow" aria-hidden="true">↻</span></button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>MADE FOR THE CHRONICALLY ONLINE</span>
+        <span class="footer-heart" aria-hidden="true">♥</span>
+        <span>© LIL SNACK — 2025</span>
+      </footer>
+    </div>
+  </body>
+</html>
